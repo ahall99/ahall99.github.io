@@ -4,4 +4,4 @@ _site
 .jekyll-metadata
 vendor
 Gemfile.lock
-gh-pages-old/
+gh-pages-old
