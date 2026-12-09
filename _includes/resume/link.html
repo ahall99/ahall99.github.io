@@ -1,0 +1,18 @@
+{%- comment -%}
+  A link whose visible text is readable on paper. Without a label, the text is
+  the URL minus its scheme and "www.". Without a url, plain text.
+  Params: url, label, class
+{%- endcomment -%}
+{%- assign text = include.label -%}
+{%- unless text -%}
+  {%- assign text = include.url | remove_first: "https://" | remove_first: "http://" | remove_first: "mailto:" | remove_first: "www." -%}
+{%- endunless -%}
+{%- unless include.label -%}
+  {%- comment -%} let long URLs wrap after a slash rather than mid-word {%- endcomment -%}
+  {%- assign text = text | replace: "/", "/<wbr>" -%}
+{%- endunless -%}
+{%- if include.url -%}
+<a{% if include.class %} class="{{ include.class }}"{% endif %} href="{{ include.url }}">{{ text }}</a>
+{%- else -%}
+<span{% if include.class %} class="{{ include.class }}"{% endif %}>{{ text }}</span>
+{%- endif -%}

@@ -1,0 +1,9 @@
+{%- comment -%} Name on the left, detail on the right. Fields: items [{name, detail, url}] {%- endcomment -%}
+<dl class="kv">
+  {%- for item in include.section.items %}
+  <div class="kv-row">
+    <dt>{% include resume/link.html url=item.url label=item.name %}</dt>
+    {%- if item.detail %}<dd>{{ item.detail }}</dd>{% endif %}
+  </div>
+  {%- endfor %}
+</dl>

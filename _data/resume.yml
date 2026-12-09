@@ -1,0 +1,173 @@
+# =============================================================================
+# Resume content. The page is built from this file by _layouts/resume.html.
+#
+# The page has three areas, each a list of sections, rendered top to bottom:
+#   top   full width, under the header
+#   main  the wide left column
+#   side  the narrow right column
+# Move a section between areas, or reorder it, by moving its block.
+#
+# Every section has a `type`, which picks its template in _includes/resume/:
+#   summary   text (Markdown)
+#   timeline  items: title, org, date, location, summary, stats, hats, points, tags
+#   projects  items: name, platform, url, label, desc, tech
+#   links     items: platform, url, label, note, color
+#   tags      groups: title, tags
+#   list      items: name, detail
+#   inline    items: plain strings
+# plus optional `title`, and `compact: true` for timelines in the side column.
+#
+# Text fields accept Markdown: **bold**, *italic*, [links](https://...).
+# Put text containing ": " (colon, space) in "double quotes".
+# A label left out of a link is made from its URL.
+# =============================================================================
+
+settings:
+  accent: "#1f5f8b"
+  accent_soft: "#e6eff6"
+  columns: "2.1fr 1fr"          # main : side
+
+basics:
+  name: Jordan Rivera
+  headline: Math Educator, Creator & Software Engineer
+  contact:
+    - url: mailto:jordan.rivera@example.com
+      label: jordan.rivera@example.com
+    - label: Seattle, WA
+    - url: https://example.com
+
+top:
+  - type: links
+    title: Find my work
+    items:
+      - platform: YouTube
+        url: https://youtube.com/@curioustangents
+        note: 240k subscribers &middot; 18M views
+        color: "#d93025"
+      - platform: Shadertoy
+        url: https://www.shadertoy.com/user/example
+        note: 60 shaders &middot; 3 staff picks
+        color: "#6a4bc4"
+      - platform: GitHub
+        url: https://github.com/example
+        note: Animation engine &middot; 1.2k stars
+        color: "#24292f"
+      - platform: Store
+        url: https://store.example.com
+        note: Posters, apparel &amp; prints
+        color: "#1a7f5a"
+
+main:
+  - type: summary
+    title: Summary
+    text: >-
+      Math educator running a YouTube channel end to end: making every video,
+      building the software behind it, and running the business around it.
+      Previously a backend and data engineer.
+
+  - type: timeline
+    title: Experience
+    items:
+      - title: Founder &amp; Creator
+        org: Curious Tangents (YouTube)
+        date: 2023 &ndash; Present
+        location: Self-employed
+        stats:
+          - value: 240k
+            label: subscribers
+          - value: 18M
+            label: views
+          - value: "42"
+            label: videos
+          - value: "9"
+            label: sponsors
+        hats:
+          - title: Engineering
+            tags: [Python, GLSL, TypeScript, FFmpeg]
+            points:
+              - Built a GPU animation engine that renders every equation from code.
+              - Automated captions, thumbnails and exports, saving ~6 hours per video.
+          - title: Media production
+            tags: [DaVinci Resolve, Blender, Reaper, Figma]
+            points:
+              - "Own the **full video pipeline**: script, storyboard, animate, edit, color."
+              - "Own the **full audio pipeline**: record, clean up, mix and master."
+              - Run social media on YouTube, Instagram and X; Shorts tripled growth.
+          - title: Business
+            tags: [Shopify, QuickBooks]
+            points:
+              - "Run the merch store: suppliers, fulfilment, sales tax and bookkeeping."
+              - Pitch sponsors; take paid video commissions from universities.
+
+      - title: Senior Software Engineer
+        org: Northwind Labs
+        date: 2021 &ndash; 2023
+        location: Remote
+        points:
+          - Redesigned billing, cutting invoice generation from 40&nbsp;min to 3&nbsp;min.
+          - Introduced contract testing across 12 services; 60% fewer incidents.
+        tags: [Go, PostgreSQL, Kafka, Kubernetes]
+
+      - title: Software Engineer
+        org: Contoso Analytics
+        date: 2019 &ndash; 2021
+        location: Seattle, WA
+        points:
+          - Built a streaming pipeline for 2M events/day with exactly-once delivery.
+        tags: [Python, TypeScript, React, AWS]
+
+  - type: list
+    title: Recognition
+    items:
+      - name: Math exposition prize, honorable mention
+        detail: "2024"
+      - name: AWS Solutions Architect &ndash; Associate
+        detail: "2022"
+
+  - type: inline
+    title: Interests
+    items: [Trail running, Film photography, Board-game design]
+
+side:
+  - type: projects
+    title: Featured work
+    items:
+      - name: Why Spheres Can't Be Flattened
+        platform: YouTube
+        url: https://youtube.com/watch?v=example
+        label: youtu.be/example
+        desc: Most-watched video; 3.1M views.
+      - name: Hyperbolic Tiling Explorer
+        platform: Shadertoy
+        url: https://www.shadertoy.com/view/example
+        desc: Real-time hyperbolic tilings.
+        tech: [GLSL]
+      - name: tangent-engine
+        platform: GitHub
+        url: https://github.com/example/tangent-engine
+        desc: The channel's animation engine.
+        tech: [Python, OpenGL]
+
+  - type: tags
+    title: Skills
+    groups:
+      - title: Languages
+        tags: [Python, TypeScript, Go, GLSL, SQL]
+      - title: Graphics &amp; math
+        tags: [OpenGL, Shaders, Blender, LaTeX]
+      - title: Media
+        tags: [DaVinci Resolve, Reaper, Audition, Figma]
+      - title: Business
+        tags: [Shopify, QuickBooks, Notion]
+
+  - type: timeline
+    title: Education
+    compact: true
+    items:
+      - title: B.S. Computer Science
+        org: University of Washington
+        date: 2015 &ndash; 2019
+        points:
+          - Minor in Mathematics
+          - GPA 3.8 / 4.0
+

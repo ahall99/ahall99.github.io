@@ -1,0 +1,24 @@
+{%- comment -%}
+  Individual works. Fields: name, platform, url, label, desc (Markdown), tech
+  The meta line (platform badge + link) sits beside the name when there is
+  room, and wraps under it in the narrow column.
+{%- endcomment -%}
+{%- for item in include.section.items %}
+<article class="project">
+  <div class="project-head">
+    <h3 class="project-name">{{ item.name }}</h3>
+    {%- if item.platform or item.url %}
+    <span class="project-meta">
+      {%- if item.platform %}<span class="platform">{{ item.platform }}</span>{% endif %}
+      {%- if item.url %}{% include resume/link.html url=item.url label=item.label class="project-link" %}{% endif -%}
+    </span>
+    {%- endif %}
+  </div>
+  {%- if item.desc %}
+  <p class="project-desc">{% include resume/md.html text=item.desc %}</p>
+  {%- endif %}
+  {%- if item.tech %}
+  <ul class="project-tech">{% for t in item.tech %}<li>{{ t }}</li>{% endfor %}</ul>
+  {%- endif %}
+</article>
+{%- endfor %}

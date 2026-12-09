@@ -1,0 +1,15 @@
+{%- comment -%}
+  Profile cards for the places your work lives.
+  Fields: platform, url, label (default: the URL), note (Markdown), color
+{%- endcomment -%}
+<ul class="links">
+  {%- for item in include.section.items %}
+  <li class="link-card"{% if item.color %} style="--link-color: {{ item.color }}"{% endif %}>
+    <span class="link-platform">{{ item.platform }}</span>
+    {% include resume/link.html url=item.url label=item.label class="link-url" %}
+    {%- if item.note %}
+    <span class="link-note">{% include resume/md.html text=item.note %}</span>
+    {%- endif %}
+  </li>
+  {%- endfor %}
+</ul>

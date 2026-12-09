@@ -1,0 +1,4 @@
+{%- comment -%} Short items on one line. Fields: items [strings, Markdown] {%- endcomment -%}
+<ul class="inline-list">
+  {%- for item in include.section.items %}<li>{% include resume/md.html text=item %}</li>{% endfor -%}
+</ul>

@@ -1,0 +1,2 @@
+{%- comment -%} Inline Markdown: renders **bold**, *italic* and [links]() without a wrapping <p>. Params: text {%- endcomment -%}
+{{- include.text | markdownify | remove: "<p>" | remove: "</p>" | strip -}}

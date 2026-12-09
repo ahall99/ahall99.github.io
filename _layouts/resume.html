@@ -1,0 +1,68 @@
+{%- comment -%}
+  Resume layout. Content comes from _data/<page.resume>.yml (default: resume.yml),
+  so several tailored resumes can share this layout. Each section is rendered
+  by _includes/resume/<type>.html.
+{%- endcomment -%}
+{%- assign data_name = page.resume | default: "resume" -%}
+{%- assign r = site.data[data_name] -%}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  {%- comment -%} The title is also the default file name when saving as PDF. {%- endcomment %}
+  <title>{{ page.title | default: "Resume" }} - {{ r.basics.name }}</title>
+  <meta name="description" content="{{ r.basics.headline | strip_html }}">
+  <link rel="stylesheet" href="{{ '/assets/css/resume.css' | relative_url }}">
+  {%- if r.settings %}
+  <style>
+    :root {
+      {%- if r.settings.accent %} --accent: {{ r.settings.accent }};{% endif %}
+      {%- if r.settings.accent_soft %} --accent-soft: {{ r.settings.accent_soft }};{% endif %}
+      {%- if r.settings.columns %} --columns: {{ r.settings.columns }};{% endif %}
+    }
+  </style>
+  {%- endif %}
+</head>
+<body>
+
+  <div class="toolbar">
+    <button type="button" class="toolbar-btn" onclick="window.print()">Save as PDF</button>
+  </div>
+
+  <main class="resume">
+
+    <header class="resume-header">
+      <div class="identity">
+        <h1 class="name">{{ r.basics.name }}</h1>
+        {%- if r.basics.headline %}
+        <p class="headline">{{ r.basics.headline }}</p>
+        {%- endif %}
+      </div>
+      <ul class="contact">
+        {%- for c in r.basics.contact %}
+        <li>{% include resume/link.html url=c.url label=c.label %}</li>
+        {%- endfor %}
+      </ul>
+    </header>
+
+    {%- if r.top %}
+    <div class="area area--top">
+      {%- include resume/sections.html sections=r.top %}
+    </div>
+    {%- endif %}
+
+    <div class="columns">
+      <div class="col col-main">
+        {%- include resume/sections.html sections=r.main %}
+      </div>
+      <aside class="col col-side">
+        {%- include resume/sections.html sections=r.side %}
+      </aside>
+    </div>
+
+    {{ content }}
+  </main>
+
+</body>
+</html>

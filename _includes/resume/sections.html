@@ -1,0 +1,14 @@
+{%- comment -%}
+  Renders a list of sections. Each gets the shared shell (title, spacing)
+  and its body from _includes/resume/<type>.html.
+  Params: sections
+{%- endcomment -%}
+{%- for section in include.sections %}
+{%- assign template = "resume/" | append: section.type | append: ".html" %}
+<section class="section section--{{ section.type }}{% if section.compact %} section--compact{% endif %}">
+  {%- if section.title %}
+  <h2 class="section-title">{{ section.title }}</h2>
+  {%- endif %}
+  {%- include {{ template }} section=section %}
+</section>
+{%- endfor %}

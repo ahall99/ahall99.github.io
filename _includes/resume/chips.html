@@ -1,0 +1,4 @@
+{%- comment -%} A row of tag chips. Params: tags, class {%- endcomment -%}
+<ul class="tags{% if include.class %} {{ include.class }}{% endif %}">
+  {%- for t in include.tags %}<li>{{ t }}</li>{% endfor -%}
+</ul>

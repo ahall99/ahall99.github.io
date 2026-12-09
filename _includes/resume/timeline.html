@@ -1,0 +1,48 @@
+{%- comment -%}
+  Roles, degrees, ventures. Every field but title is optional:
+    org, date, location   the heading
+    summary               one Markdown line under the heading
+    stats                 [{value, label}] key numbers, e.g. subscribers
+    hats                  [{title, points, tags}] areas of a many-hats role
+    points                bullet points (Markdown)
+    tags                  chips, e.g. the tech used
+{%- endcomment -%}
+{%- for item in include.section.items %}
+<article class="entry">
+  <div class="entry-head">
+    <h3 class="entry-title">{{ item.title }}</h3>
+    {%- if item.date %}<span class="entry-date">{{ item.date }}</span>{% endif %}
+    {%- if item.org %}<span class="entry-org">{% include resume/link.html url=item.url label=item.org %}</span>{% endif %}
+    {%- if item.location %}<span class="entry-loc">{{ item.location }}</span>{% endif %}
+  </div>
+
+  {%- if item.summary %}
+  <p class="entry-summary">{% include resume/md.html text=item.summary %}</p>
+  {%- endif %}
+
+  {%- if item.stats %}
+  <dl class="stats">
+    {%- for s in item.stats %}
+    <div class="stat"><dt>{{ s.value }}</dt><dd>{{ s.label }}</dd></div>
+    {%- endfor %}
+  </dl>
+  {%- endif %}
+
+  {%- if item.hats %}
+  <div class="hats">
+    {%- for hat in item.hats %}
+    <div class="hat">
+      <div class="hat-head">
+        <h4 class="hat-title">{{ hat.title }}</h4>
+        {%- if hat.tags %}{% include resume/chips.html tags=hat.tags class="tags--small" %}{% endif %}
+      </div>
+      {%- include resume/points.html points=hat.points %}
+    </div>
+    {%- endfor %}
+  </div>
+  {%- endif %}
+
+  {%- include resume/points.html points=item.points %}
+  {%- if item.tags %}{% include resume/chips.html tags=item.tags class="tags--small entry-tags" %}{% endif %}
+</article>
+{%- endfor %}

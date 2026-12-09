@@ -1,0 +1,8 @@
+{%- comment -%} Bullet points (Markdown). Params: points {%- endcomment -%}
+{%- if include.points %}
+<ul class="points">
+  {%- for p in include.points %}
+  <li>{% include resume/md.html text=p %}</li>
+  {%- endfor %}
+</ul>
+{%- endif %}

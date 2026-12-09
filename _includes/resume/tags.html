@@ -1,0 +1,7 @@
+{%- comment -%} Grouped chips. Fields: groups [{title, tags}] {%- endcomment -%}
+{%- for group in include.section.groups %}
+<div class="tag-group">
+  {%- if group.title %}<h3 class="tag-group-title">{{ group.title }}</h3>{% endif %}
+  {%- include resume/chips.html tags=group.tags %}
+</div>
+{%- endfor %}
