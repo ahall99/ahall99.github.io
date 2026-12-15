@@ -28,146 +28,158 @@ settings:
   columns: "2.1fr 1fr"          # main : side
 
 basics:
-  name: Jordan Rivera
+  name: Anthony Hall
   headline: Math Educator, Creator & Software Engineer
   contact:
-    - url: mailto:jordan.rivera@example.com
-      label: jordan.rivera@example.com
-    - label: Seattle, WA
-    - url: https://example.com
+    - url: mailto:anthonymhall99@gmail.com
+      label: anthonymhall99@gmail.com
+    - label: San Francisco, CA
+    - url: https://ahall99.github.io/
 
 top:
   - type: links
     title: Find my work
     items:
       - platform: YouTube
-        url: https://youtube.com/@curioustangents
-        note: 240k subscribers &middot; 18M views
+        url: https://youtube.com/@cosine_tony
+        note: 8.6k subscribers &middot; 1.1M views
         color: "#d93025"
       - platform: Shadertoy
-        url: https://www.shadertoy.com/user/example
-        note: 60 shaders &middot; 3 staff picks
+        url: https://www.shadertoy.com/user/amhall/sort=newest
+        label: shadertoy.com/user/amhall
+        note: 17 shaders
         color: "#6a4bc4"
       - platform: GitHub
-        url: https://github.com/example
-        note: Animation engine &middot; 1.2k stars
+        url: https://github.com/ahall99
+        note: Weightforms &middot; jameshball/osci-render
         color: "#24292f"
-      - platform: Store
-        url: https://store.example.com
-        note: Posters, apparel &amp; prints
-        color: "#1a7f5a"
+      # - platform: Store
+      #   url: https://cosine-tony-shop.fourthwall.com
+      #   note: Apparel
+      #   color: "#1a7f5a"
 
 main:
   - type: summary
     title: Summary
     text: >-
-      Math educator running a YouTube channel end to end: making every video,
+      Math educator running an audio engineering focused YouTube channel end to end: making every video,
       building the software behind it, and running the business around it.
-      Previously a backend and data engineer.
+      Previously a pipeline software engineer.
 
   - type: timeline
     title: Experience
     items:
       - title: Founder &amp; Creator
-        org: Curious Tangents (YouTube)
-        date: 2023 &ndash; Present
+        org: Cosine Tony (YouTube)
+        date: Jan 2025 - Present
         location: Self-employed
         stats:
-          - value: 240k
+          - value: 8.6k
             label: subscribers
-          - value: 18M
+          - value: 1.1M
             label: views
-          - value: "42"
-            label: videos
-          - value: "9"
-            label: sponsors
+          # - value: "15"
+          #   label: videos
+          - value: "2"
+            label: sponsors (affiliates)
         hats:
           - title: Engineering
-            tags: [Python, GLSL, TypeScript, FFmpeg]
+            tags: [C++, Python, GLSL, Java, Max MSP]
             points:
-              - Built a GPU animation engine that renders every equation from code.
-              - Automated captions, thumbnails and exports, saving ~6 hours per video.
-          - title: Media production
-            tags: [DaVinci Resolve, Blender, Reaper, Figma]
+              - Built a C++ animation engine for non-realtime highly parallel animations
+              - Make procedural animations with custom software, Processing, Shadertoy, and manim
+              - Develop misc tools for videos and for patrons (see Weightforms repo) in C++, Python, and Max MSP
+              - Built C++ tools for generating merch prints
+          - title: Media Production
+            tags: [DaVinci Resolve, Ableton Live, FFmpeg]
             points:
-              - "Own the **full video pipeline**: script, storyboard, animate, edit, color."
-              - "Own the **full audio pipeline**: record, clean up, mix and master."
-              - Run social media on YouTube, Instagram and X; Shorts tripled growth.
+              - "Own the **full video pipeline**: script, film, animate, edit"
+              - "Own the **full audio pipeline**: record, synthesize, mix and master"
+              # - Run social media on YouTube, Instagram and Tiktok; 3.6m views from top 3 shorts alone
+              - Run social media on YouTube, Instagram and Tiktok; 4M+ total views
           - title: Business
-            tags: [Shopify, QuickBooks]
+            tags: [Shopify, Fourthwall, Patreon]
             points:
-              - "Run the merch store: suppliers, fulfilment, sales tax and bookkeeping."
-              - Pitch sponsors; take paid video commissions from universities.
+              - "Run the merch store: suppliers, fulfilment, sales tax, international compliance, and bookkeeping"
+              - Outreach and deals with sponsors/affiliates
+              - Manage relations and commissions with artists for featured demos
+              - 6 total revenue streams
 
-      - title: Senior Software Engineer
-        org: Northwind Labs
-        date: 2021 &ndash; 2023
-        location: Remote
+      - title: Pipeline Software Engineer
+        org: Shield AI (formerly Aechelon Technology)
+        date: May 2022 - Dec 2024
+        location: San Francisco, CA (Hybrid)
         points:
-          - Redesigned billing, cutting invoice generation from 40&nbsp;min to 3&nbsp;min.
-          - Introduced contract testing across 12 services; 60% fewer incidents.
-        tags: [Go, PostgreSQL, Kafka, Kubernetes]
+          - Developed C++ tools for artists to model the real world for a flight simulator
+          - Developed Python tools to automate and interface with C++ tools
+          - Implemented real-world scenarios in the flight simulator in Lua and C++
+        tags: [C++, Python, Lua, MongoDB, WPF]
 
-      - title: Software Engineer
-        org: Contoso Analytics
-        date: 2019 &ndash; 2021
-        location: Seattle, WA
+      - title: Software Development Engineer Intern
+        org: Kyocera Document Solutions
+        date: Summer 2018, Summer 2019
+        location: Torrance, CA
         points:
-          - Built a streaming pipeline for 2M events/day with exactly-once delivery.
-        tags: [Python, TypeScript, React, AWS]
+          - Developed a user interface application for CLI tools using C#/WPF and C
+          - Developed a web client using HTML/CSS with Bootstrap
+          - Used and added features to printer performance assessment tools in C++
+        tags: [C#, WPF, C, C++, HTML, CSS, Bootstrap]
 
   - type: list
-    title: Recognition
+    title: Misc Freelance/Part-Time
     items:
-      - name: Math exposition prize, honorable mention
-        detail: "2024"
-      - name: AWS Solutions Architect &ndash; Associate
-        detail: "2022"
+      - name: Misc software improvements (e.g. osci-render), procedural music visualizers and VJ loops, math tutoring, Sitting Pretty Dog Resort
+      #  detail: year
+      #- name: 
 
-  - type: inline
-    title: Interests
-    items: [Trail running, Film photography, Board-game design]
+  # - type: inline
+  #   title: Interests
+  #   items: [Oscilloscope Music Production, Minecraft Modding, Bodybuilding, Cycling]
 
 side:
   - type: projects
-    title: Featured work
+    title: Featured Work
     items:
-      - name: Why Spheres Can't Be Flattened
+      - name: This Music Draws Pictures When You Play It
         platform: YouTube
-        url: https://youtube.com/watch?v=example
-        label: youtu.be/example
-        desc: Most-watched video; 3.1M views.
-      - name: Hyperbolic Tiling Explorer
+        url: https://youtu.be/aACHxWfsWjU
+        # label: youtu.be/aACHxWfsWjU
+        desc: In-depth explanation of oscilloscope music; 588k views.
+      - name: Log-Polar Terrain
         platform: Shadertoy
-        url: https://www.shadertoy.com/view/example
-        desc: Real-time hyperbolic tilings.
+        url: https://www.shadertoy.com/view/Ds2SWt
+        desc: Radial fractal noise with analytic normals.
         tech: [GLSL]
-      - name: tangent-engine
+      - name: Weightforms
         platform: GitHub
-        url: https://github.com/example/tangent-engine
-        desc: The channel's animation engine.
-        tech: [Python, OpenGL]
+        url: https://github.com/ahall99/Weightforms
+        desc: Powerful wavetable &amp; granular Max for Live synthesizer for the upcoming Cosine Tony video.
+        tech: [Max MSP, Python]
+      # - name: "Is _____ An Instrument?"
+      #   platform: YouTube (WIP)
+      #   desc: "Upcoming video: synthesizing audio from real-world data; explaining how audio properties are affected by the source physical properties. Spoilers removed!"
 
   - type: tags
     title: Skills
     groups:
       - title: Languages
-        tags: [Python, TypeScript, Go, GLSL, SQL]
-      - title: Graphics &amp; math
-        tags: [OpenGL, Shaders, Blender, LaTeX]
+        tags: [C++, Python, C#, Java, HTML, CSS]
+      - title: Graphics &amp; Math
+        tags: [GLSL, C++, Processing, manim, LaTeX]
+      - title: Audio Engineering
+        tags: [Max MSP, C++, osci-render]
       - title: Media
-        tags: [DaVinci Resolve, Reaper, Audition, Figma]
+        tags: [DaVinci Resolve, Ableton Live, FFmpeg]
       - title: Business
-        tags: [Shopify, QuickBooks, Notion]
+        tags: [Shopify, Fourthwall, Patreon, Ko-fi, Bandcamp]
 
   - type: timeline
     title: Education
     compact: true
     items:
-      - title: B.S. Computer Science
-        org: University of Washington
-        date: 2015 &ndash; 2019
+      - title: B.S., Computer Science
+        org: University of California, Santa Barbara
+        date: 2017 - 2021
         points:
-          - Minor in Mathematics
-          - GPA 3.8 / 4.0
-
+          - Graduated with Honors
+          - 3.80 GPA
