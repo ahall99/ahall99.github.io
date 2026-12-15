@@ -25,46 +25,47 @@
 settings:
   accent: "#1f5f8b"
   accent_soft: "#e6eff6"
-  columns: "2.1fr 1fr"          # main : side
+  columns: "2.4fr 1fr"          # main : side
 
 basics:
   name: Anthony Hall
-  headline: Math Educator, Creator & Software Engineer
+  headline: Software Engineer & Educational Math Creator
   contact:
     - url: mailto:anthonymhall99@gmail.com
       label: anthonymhall99@gmail.com
     - label: San Francisco, CA
-    - url: https://ahall99.github.io/
+    - url: https://ahall99.github.io
+    # - url: https://www.shadertoy.com/user/amhall/sort=newest
+      # label: shadertoy.com/user/amhall
 
-top:
-  - type: links
-    title: Find my work
-    items:
-      - platform: YouTube
-        url: https://youtube.com/@cosine_tony
-        note: 8.6k subscribers &middot; 1.1M views
-        color: "#d93025"
-      - platform: Shadertoy
-        url: https://www.shadertoy.com/user/amhall/sort=newest
-        label: shadertoy.com/user/amhall
-        note: 17 shaders
-        color: "#6a4bc4"
-      - platform: GitHub
-        url: https://github.com/ahall99
-        note: Weightforms &middot; jameshball/osci-render
-        color: "#24292f"
-      # - platform: Store
-      #   url: https://cosine-tony-shop.fourthwall.com
-      #   note: Apparel
-      #   color: "#1a7f5a"
+# top:
+  # - type: links
+    # title: Find my work
+    # items:
+      # - platform: YouTube
+        # url: https://youtube.com/@cosine_tony
+        # note: 8.6k subscribers &middot; 1.1M views
+        # color: "#d93025"
+      # - platform: Shadertoy
+        # url: https://www.shadertoy.com/user/amhall/sort=newest
+        # label: shadertoy.com/user/amhall
+        # note: 17 shaders
+        # color: "#6a4bc4"
+      # - platform: GitHub
+        # url: https://github.com/ahall99
+        # note: Weightforms &middot; jameshball/osci-render
+        # color: "#24292f"
+      # # - platform: Store
+      # #   url: https://cosine-tony-shop.fourthwall.com
+      # #   note: Apparel
+      # #   color: "#1a7f5a"
 
 main:
   - type: summary
     title: Summary
     text: >-
-      Math educator running an audio engineering focused YouTube channel end to end: making every video,
+      Software engineer running an educational YouTube channel end to end: making every video,
       building the software behind it, and running the business around it.
-      Previously a pipeline software engineer.
 
   - type: timeline
     title: Experience
@@ -81,56 +82,56 @@ main:
           # - value: "15"
           #   label: videos
           - value: "2"
-            label: sponsors (affiliates)
+            label: partnerships
         hats:
           - title: Engineering
             tags: [C++, Python, GLSL, Java, Max MSP]
             points:
               - Built a C++ animation engine for non-realtime highly parallel animations
-              - Make procedural animations with custom software, Processing, Shadertoy, and manim
-              - Develop misc tools for videos and for patrons (see Weightforms repo) in C++, Python, and Max MSP
+              - Make procedural animations with own software, Processing, Shadertoy, manim
+              - Develop synthesizers and misc tools for videos in Max MSP, C++, and Python
               - Built C++ tools for generating merch prints
           - title: Media Production
             tags: [DaVinci Resolve, Ableton Live, FFmpeg]
             points:
               - "Own the **full video pipeline**: script, film, animate, edit"
               - "Own the **full audio pipeline**: record, synthesize, mix and master"
-              # - Run social media on YouTube, Instagram and Tiktok; 3.6m views from top 3 shorts alone
-              - Run social media on YouTube, Instagram and Tiktok; 4M+ total views
+              - Run social media on YouTube, Instagram and TikTok; 4M+ total views
           - title: Business
             tags: [Shopify, Fourthwall, Patreon]
             points:
-              - "Run the merch store: suppliers, fulfilment, sales tax, international compliance, and bookkeeping"
-              - Outreach and deals with sponsors/affiliates
-              - Manage relations and commissions with artists for featured demos
-              - 6 total revenue streams
+              - "Run the merch store: suppliers, fulfillment, taxes, international compliance, and bookkeeping"
+              - Outreach and contracts with sponsors/affiliates
+              - Manage relations and commissions with artists for one-shot demos
 
       - title: Pipeline Software Engineer
         org: Shield AI (formerly Aechelon Technology)
         date: May 2022 - Dec 2024
         location: San Francisco, CA (Hybrid)
         points:
-          - Developed C++ tools for artists to model the real world for a flight simulator
-          - Developed Python tools to automate and interface with C++ tools
+          - Developed C++ and Python tools to greatly speed up the workflows of artists modelling the real world for a flight simulator
+          - Developed a Qt application for artists to easily find important assets and metadata
           - Implemented real-world scenarios in the flight simulator in Lua and C++
-        tags: [C++, Python, Lua, MongoDB, WPF]
+          - Designed and improved solutions to complex 3D geometry problems
+        tags: [C++, Python, Lua, MongoDB, Qt]
 
       - title: Software Development Engineer Intern
         org: Kyocera Document Solutions
         date: Summer 2018, Summer 2019
         location: Torrance, CA
         points:
-          - Developed a user interface application for CLI tools using C#/WPF and C
-          - Developed a web client using HTML/CSS with Bootstrap
-          - Used and added features to printer performance assessment tools in C++
+          - Developed tools for test engineers in C#/WPF, C++, and HTML/CSS/Bootstrap
+          - Gathered and processed printer software performance data
         tags: [C#, WPF, C, C++, HTML, CSS, Bootstrap]
-
-  - type: list
-    title: Misc Freelance/Part-Time
-    items:
-      - name: Misc software improvements (e.g. osci-render), procedural music visualizers and VJ loops, math tutoring, Sitting Pretty Dog Resort
-      #  detail: year
-      #- name: 
+        
+      - title: Misc Freelance/Part-Time
+        date: Oct 2024 - Present
+        points:
+          - Misc software one-shots, e.g. added many FX to osci-render synthesizer
+          - Procedural music visualizers and VJ loops for musicians e.g. Zorrovian
+          - Private math and programming tutoring
+          - Dog caretaker at Sitting Pretty Dog Resort (2021 - 2022)
+        tags: [C++, GLSL, Lua]
 
   # - type: inline
   #   title: Interests
@@ -141,19 +142,19 @@ side:
     title: Featured Work
     items:
       - name: This Music Draws Pictures When You Play It
-        platform: YouTube
+        # platform: YouTube
         url: https://youtu.be/aACHxWfsWjU
         # label: youtu.be/aACHxWfsWjU
-        desc: In-depth explanation of oscilloscope music; 588k views.
+        desc: "Explains oscilloscope music: L/R audio channels drive X/Y vector graphics. 588k views."
       - name: Log-Polar Terrain
-        platform: Shadertoy
+        # platform: Shadertoy
         url: https://www.shadertoy.com/view/Ds2SWt
-        desc: Radial fractal noise with analytic normals.
+        desc: Radial fractal noise with analytic normals
         tech: [GLSL]
       - name: Weightforms
-        platform: GitHub
+        # platform: GitHub
         url: https://github.com/ahall99/Weightforms
-        desc: Powerful wavetable &amp; granular Max for Live synthesizer for the upcoming Cosine Tony video.
+        desc: Stereo wavetable &amp; granular synthesizer for the upcoming Cosine Tony video
         tech: [Max MSP, Python]
       # - name: "Is _____ An Instrument?"
       #   platform: YouTube (WIP)
@@ -163,11 +164,11 @@ side:
     title: Skills
     groups:
       - title: Languages
-        tags: [C++, Python, C#, Java, HTML, CSS]
+        tags: [C++, Python, Lua, C#, Java, HTML, CSS]
+      - title: Audio Programming &amp; DSP
+        tags: [Max MSP, osci-render]
       - title: Graphics &amp; Math
-        tags: [GLSL, C++, Processing, manim, LaTeX]
-      - title: Audio Engineering
-        tags: [Max MSP, C++, osci-render]
+        tags: [GLSL, Processing, manim, LaTeX]
       - title: Media
         tags: [DaVinci Resolve, Ableton Live, FFmpeg]
       - title: Business
@@ -181,5 +182,4 @@ side:
         org: University of California, Santa Barbara
         date: 2017 - 2021
         points:
-          - Graduated with Honors
-          - 3.80 GPA
+          - 3.80 GPA, Honors
