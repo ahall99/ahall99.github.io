@@ -63,6 +63,9 @@ basics:
 main:
   - type: summary
     title: Summary
+    
+    # Software engineer specializing in C++, procedural graphics, and creative software.
+    # Independently develop the tools, animations, and audio software behind an educational YouTube channel with over 1M views.
     text: >-
       Software engineer running an educational YouTube channel end to end: making every video,
       building the software behind it, and running the business around it.
@@ -88,8 +91,8 @@ main:
             tags: [C++, Python, GLSL, Java, Max MSP]
             points:
               - Built a C++ animation engine for non-realtime highly parallel animations
-              - Make procedural animations with own software, Processing, Shadertoy, manim
-              - Develop synthesizers and misc tools for videos in Max MSP, C++, and Python
+              - Develop procedural animations with own software, Processing, Shadertoy, manim
+              - Develop synthesizers and supporting tools for videos in Max MSP, C++, and Python
               - Built C++ tools for generating merch prints
           - title: Media Production
             tags: [DaVinci Resolve, Ableton Live, FFmpeg]
@@ -109,7 +112,7 @@ main:
         date: May 2022 - Dec 2024
         location: San Francisco, CA (Hybrid)
         points:
-          - Developed C++ and Python tools to greatly speed up the workflows of artists modelling the real world for a flight simulator
+          - Developed C++ and Python tools to greatly speed up the workflows of artists modeling the real world for a flight simulator
           - Developed a Qt application for artists to easily find important assets and metadata
           - Implemented real-world scenarios in the flight simulator in Lua and C++
           - Designed and improved solutions to complex 3D geometry problems
