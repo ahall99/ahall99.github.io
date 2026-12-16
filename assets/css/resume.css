@@ -21,7 +21,8 @@
      screen, narrow  single column, full width (≤ 760px)
      print           US Letter, 0.5in margins, two columns
 
-   --accent, --accent-soft and --columns can be set in _data/resume.yml.
+   --accent, --accent-soft, --columns and --print-scale (print_scale) can be
+   set under settings in _data/resume.yml.
    ========================================================================== */
 
 :root {
@@ -46,6 +47,7 @@
   --columns: 2.1fr 1fr;     /* main : side */
   --col-gap: 0.32in;
   --section-gap: 1.05em;
+  --print-scale: 1;         /* print only; set by print_scale in the data file */
 }
 
 /* ---------- Base ---------- */
@@ -137,7 +139,7 @@ a:hover { color: var(--accent); border-color: currentColor; }
   flex-wrap: wrap;
   justify-content: flex-end;
   max-width: 3.4in;
-  gap: 0.1em 1.2em;
+  gap: 0.1em 0.8em;   /* wider gaps split the line apart in PDF text */
   font-size: 0.92em;
   color: var(--muted);
   text-align: right;
@@ -165,9 +167,9 @@ a:hover { color: var(--accent); border-color: currentColor; }
 .section + .section { margin-top: var(--section-gap); }
 
 .section-title {
-  font-size: 0.82em;
+  font-size: 0.9em;
   font-weight: 700;
-  letter-spacing: 0.12em;
+  letter-spacing: 0.05em;  /* wider tracking makes PDF extractors (Poppler) space out the letters */
   text-transform: uppercase;
   color: var(--accent);
   padding-bottom: 0.3em;
@@ -183,15 +185,32 @@ a:hover { color: var(--accent); border-color: currentColor; }
 }
 .points li + li { margin-top: 0.12em; }
 .points li::before {
-  content: "";
+  content: "\2022";         /* a real character, so PDF text keeps the points apart */
   position: absolute;
-  left: 0.2em;
-  top: 0.6em;
-  width: 0.32em;
-  height: 0.32em;
-  border-radius: 50%;
-  background: var(--accent);
+  left: 0.15em;
+  top: 0;
+  color: var(--accent);
 }
+
+/* Invisible commas between items that are only separated visually (chips,
+   stats, contact), so text copied or extracted from the PDF reads
+   "Max MSP, DaVinci Resolve" rather than "Max MSP DaVinci Resolve".
+   Only color: transparent survives into the PDF text layer: font-size 0,
+   opacity 0 and clipping all drop the text. Absolute, so they take no space. */
+.tags li:not(:last-child)::after,
+.stat:not(:last-child) dd::after,
+.contact li:not(:last-child)::after {
+  content: ",";
+  position: absolute;
+  color: transparent;
+}
+.tags li, .stat dd, .contact li { position: relative; }
+/* in the gap between chips, not inside the padding, so the words on either
+   side of it stay close enough to be read as one line */
+.tags li:not(:last-child)::after { left: 100%; }
+/* Chrome drops an absolute comma at the end of a wrapped flex line, so the
+   contact list (which wraps) keeps its commas inline */
+.contact li:not(:last-child)::after { position: static; }
 
 .tags {
   display: flex;
@@ -252,7 +271,7 @@ a:hover { color: var(--accent); border-color: currentColor; }
 .stats {
   display: flex;
   flex-wrap: wrap;
-  gap: 0.3em 1.6em;
+  gap: 0.3em 0.9em;   /* wider gaps split the row into separate lines in PDF text */
   margin: 0.4em 0 0.1em;
 }
 .stat {
@@ -300,7 +319,9 @@ a:hover { color: var(--accent); border-color: currentColor; }
 .section--compact .entry-title { font-size: 1em; }
 .section--compact .points { color: var(--muted); font-size: 0.92em; }
 .section--compact .points li { padding-left: 0; }
-.section--compact .points li::before { display: none; }
+/* hidden, but still separates points in PDF text; kept left of the text so
+   extractors don't splice it into the first word */
+.section--compact .points li::before { color: transparent; left: auto; right: calc(100% + 0.3em); }
 
 /* ---------- Type: projects ---------- */
 
@@ -314,7 +335,7 @@ a:hover { color: var(--accent); border-color: currentColor; }
   gap: 0 1em;
 }
 .project-name {
-  font-size: 1.02em;
+  font-size: 1.0em;
   font-weight: 650;
 }
 .project-meta {
@@ -375,7 +396,7 @@ a:hover { color: var(--accent); border-color: currentColor; }
 .link-platform {
   font-size: 0.78em;
   font-weight: 700;
-  letter-spacing: 0.1em;
+  letter-spacing: 0.08em;
   text-transform: uppercase;
   color: var(--link-color);
 }
@@ -496,6 +517,7 @@ a:hover { color: var(--accent); border-color: currentColor; }
     min-height: 0;
     margin: 0;
     padding: 0;               /* @page supplies the margin */
+    zoom: var(--print-scale); /* settings.print_scale: shrink to fit, like the print dialog's Scale */
     box-shadow: none;
   }
 

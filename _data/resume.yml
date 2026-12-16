@@ -25,15 +25,16 @@
 settings:
   accent: "#1f5f8b"
   accent_soft: "#e6eff6"
-  columns: "2.4fr 1fr"          # main : side
+  columns: "2.5fr 1fr"          # main : side
+  print_scale: 1.0           # print/PDF only: like the print dialog's Scale, so it fits on one page
 
 basics:
   name: Anthony Hall
   headline: Software Engineer & Educational Math Creator
   contact:
+    - label: San Francisco, CA
     - url: mailto:anthonymhall99@gmail.com
       label: anthonymhall99@gmail.com
-    - label: San Francisco, CA
     - url: https://ahall99.github.io
     # - url: https://www.shadertoy.com/user/amhall/sort=newest
       # label: shadertoy.com/user/amhall
