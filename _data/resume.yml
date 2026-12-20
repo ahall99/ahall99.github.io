@@ -26,7 +26,7 @@ settings:
   accent: "#1f5f8b"
   accent_soft: "#e6eff6"
   columns: "2.5fr 1fr"          # main : side
-  print_scale: 1.0           # print/PDF only: like the print dialog's Scale, so it fits on one page
+  print_scale: 0.97           # print/PDF only: like the print dialog's Scale, so it fits on one page
 
 basics:
   name: Anthony Hall
@@ -36,8 +36,8 @@ basics:
     - url: mailto:anthonymhall99@gmail.com
       label: anthonymhall99@gmail.com
     - url: https://ahall99.github.io
-    # - url: https://www.shadertoy.com/user/amhall/sort=newest
-      # label: shadertoy.com/user/amhall
+    - url: https://www.shadertoy.com/user/amhall/sort=newest
+      label: shadertoy.com/user/amhall
 
 # top:
   # - type: links
@@ -104,19 +104,19 @@ main:
           - title: Business
             tags: [Shopify, Fourthwall, Patreon]
             points:
-              - "Run the merch store: suppliers, fulfillment, taxes, international compliance, and bookkeeping"
+              - "Run the merch store: suppliers, fulfillment, taxes, international compliance, etc."
               - Outreach and contracts with sponsors/affiliates
               - Manage relations and commissions with artists for one-shot demos
 
       - title: Pipeline Software Engineer
-        org: Shield AI (formerly Aechelon Technology)
+        org: Aechelon Technology
         date: May 2022 - Dec 2024
-        location: San Francisco, CA (Hybrid)
+        location: San Francisco, CA
         points:
-          - Developed C++ and Python tools to greatly speed up the workflows of artists modeling the real world for a flight simulator
-          - Developed a Qt application for artists to easily find important assets and metadata
-          - Implemented real-world scenarios in the flight simulator in Lua and C++
-          - Designed and improved solutions to complex 3D geometry problems
+          - Developed C++ tools and applications to streamline workflows modeling the real world for a flight simulator, including geometry processing and asset discovery
+          - Engineered automated asset integration pipelines in Python, streamlining multi-stage processes for baking terrain, imagery, buildings, and other world data
+          - Extended C++/Lua simulation infrastructure to implement interactive real-world training scenarios, leveraging advanced 3D geometry and spatial transformations
+          - Designed and optimized algorithms for computationally and conceptually challenging 3D geometry problems
         tags: [C++, Python, Lua, MongoDB, Qt]
 
       - title: Software Development Engineer Intern
